@@ -1,4 +1,4 @@
-# Brick Engine (working name)
+# Brick Engine 
 
 A C++ game engine + editor with a Unity-style workflow.
 OpenGL 3.3 - 4.6 (picked automatically for your GPU) with GLSL shaders, built with GCC + make, runs on Linux (Wayland first) and Windows.
