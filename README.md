@@ -7,7 +7,7 @@ OpenGL 3.3 - 4.6 (picked automatically for your GPU) with GLSL shaders, built wi
 |---|---|
 | GameObject / empty GameObject | **Brick** / **empty Brick** (no components) |
 | Hierarchy | **Foundation Explorer** |
-| MonoBehaviour (C#) | **Component** (C++) |
+| **Component** (C++) |
 | `[SerializeField]` / public fields | fields listed in `Reflect()` |
 | Rigidbody | **Dynamic Bone** |
 | SkinnedMeshRenderer + bones | **Skinmesh** + **Skin Skeleton** (fed by a `.sf` Skinmesh Foundation) |
