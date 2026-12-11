@@ -2,21 +2,19 @@
 
 A C++ game engine + editor with a Unity-style workflow.
 OpenGL 3.3 - 4.6 (picked automatically for your GPU) with GLSL shaders, built with GCC + make, runs on Linux (Wayland first) and Windows.
-
-| Unity | Brick Engine |
-|---|---|
-| GameObject / empty GameObject | **Brick** / **empty Brick** (no components) |
-| Hierarchy | **Foundation Explorer** |
+| Brick Engine |
+| **Brick** / **empty Brick** (no components) |
+| **Foundation Explorer** |
 | **Component** (C++) |
-| `[SerializeField]` / public fields | fields listed in `Reflect()` |
-| Rigidbody | **Dynamic Bone** |
+| fields listed in `Reflect()` |
+| **Dynamic Bone** |
 | SkinnedMeshRenderer + bones | **Skinmesh** + **Skin Skeleton** (fed by a `.sf` Skinmesh Foundation) |
-| Material asset | **Material** component (attached to a shader) |
-| Standard shader | **Cornerstone** shader |
-| RenderTexture | **Stream Texture** (`.stex`) |
-| Unity Hub | the launcher you see when starting `BrickEditor` |
-| `Debug.Log` | `Log::Info` (or plain `printf`) |
-| Library/ | `tmp/` |
+| **Material** component (attached to a shader) |
+| **Cornerstone** shader |
+| **Stream Texture** (`.stex`) |
+| the launcher you see when starting `BrickEditor` |
+| `Log::Info` (or plain `printf`) |
+| `tmp/` |
 
 ---
 
